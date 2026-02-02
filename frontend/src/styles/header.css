@@ -1,0 +1,142 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(75, 0, 130, 0.2);
+}
+
+.header-nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.header-logo {
+  font-family: var(--font-elegant);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-white);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.header-logo:hover {
+  text-decoration: none;
+  color: var(--color-white);
+  opacity: 0.9;
+}
+
+.header-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  list-style: none;
+}
+
+.header-links a,
+.header-links .dropdown-trigger {
+  color: var(--color-white);
+  text-decoration: none;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  padding: 0.25rem 0;
+}
+
+.header-links a:hover,
+.header-links .dropdown-trigger:hover {
+  text-decoration: underline;
+  color: var(--color-white);
+}
+
+.dropdown-wrap {
+  position: relative;
+}
+
+.dropdown-trigger {
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.25rem;
+  min-width: 160px;
+  background: var(--color-purple);
+  border: 1px solid var(--color-purple-border);
+  border-radius: 4px;
+  list-style: none;
+  padding: 0.5rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-menu li {
+  padding: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--color-white);
+}
+
+.dropdown-menu a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.header-search-input {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--color-purple-border);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  min-width: 140px;
+  background: var(--color-white);
+  color: var(--color-purple);
+}
+
+.header-search-input::placeholder {
+  color: var(--color-purple);
+  opacity: 0.7;
+}
+
+.header-search-btn {
+  padding: 0.4rem 0.75rem;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.header-search-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .header-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .header-links {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .header-search {
+    margin-left: 0;
+    width: 100%;
+  }
+  .header-search-input {
+    flex: 1;
+  }
+}

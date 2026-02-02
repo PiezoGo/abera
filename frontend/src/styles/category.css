@@ -1,0 +1,136 @@
+.category-page {
+  min-height: 60vh;
+}
+
+.category-banner {
+  padding: 2rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.category-banner-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-title {
+  font-family: var(--font-elegant);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.category-search-info {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+}
+
+.category-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+}
+
+.category-sidebar {
+  border-right: 1px solid var(--color-purple-border);
+  padding-right: 1.5rem;
+}
+
+.sidebar-block {
+  margin-bottom: 1rem;
+}
+
+.sidebar-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+  color: var(--color-purple);
+}
+
+.sidebar-select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--color-purple-border);
+  border-radius: 4px;
+  background: var(--color-white);
+  color: var(--color-purple);
+  font-size: 0.95rem;
+}
+
+.category-main {
+  min-width: 0;
+}
+
+.category-loading,
+.category-empty {
+  text-align: center;
+  padding: 2rem;
+  color: var(--color-purple);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .category-layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .category-sidebar {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid var(--color-purple-border);
+    padding-bottom: 1rem;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.pagination-btn {
+  padding: 0.5rem 1rem;
+  background: var(--color-purple);
+  color: var(--color-white);
+  border: none;
+  border-radius: 4px;
+  font-family: var(--font-elegant);
+  font-size: 0.95rem;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-btn:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+.pagination-info {
+  font-size: 0.95rem;
+  color: var(--color-purple);
+}
